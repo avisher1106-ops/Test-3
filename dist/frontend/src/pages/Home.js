@@ -1,0 +1,13 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { Box, Container, Paper, Typography } from '@mui/material';
+import EventNoteIcon from '@mui/icons-material/EventNote';
+import GroupsIcon from '@mui/icons-material/Groups';
+import ScheduleIcon from '@mui/icons-material/Schedule';
+export default function Home() {
+    return (_jsx(Container, { maxWidth: "md", sx: { mt: 6 }, children: _jsxs(Paper, { sx: { p: { xs: 4, md: 8 }, textAlign: 'center', borderRadius: 4, border: '1px solid', borderColor: 'divider' }, children: [_jsxs(Box, { sx: { display: 'flex', justifyContent: 'center', gap: 3, mb: 4 }, children: [_jsx(GroupsIcon, { sx: { fontSize: 80, color: 'primary.main' } }), _jsx(EventNoteIcon, { sx: { fontSize: 80, color: 'secondary.main' } }), _jsx(ScheduleIcon, { sx: { fontSize: 80, color: 'primary.light' } })] }), _jsx(Typography, { variant: "h3", fontWeight: 700, color: "primary", gutterBottom: true, children: "\u05DE\u05E2\u05E8\u05DB\u05EA \u05E0\u05D9\u05D4\u05D5\u05DC \u05E4\u05D2\u05D9\u05E9\u05D5\u05EA" }), _jsx(Typography, { variant: "h6", color: "text.secondary", sx: { maxWidth: 560, mx: 'auto', lineHeight: 1.9, mb: 5 }, children: "\u05E4\u05DC\u05D8\u05E4\u05D5\u05E8\u05DE\u05D4 \u05DE\u05E8\u05DB\u05D6\u05D9\u05EA \u05DC\u05E0\u05D9\u05D4\u05D5\u05DC \u05E4\u05D2\u05D9\u05E9\u05D5\u05EA \u05E7\u05D1\u05D5\u05E6\u05D5\u05EA \u05D4\u05E4\u05D9\u05EA\u05D5\u05D7 \u05D1\u05D7\u05D1\u05E8\u05D4. \u05E2\u05E7\u05D1\u05D5 \u05D0\u05D7\u05E8 \u05DC\u05D5\u05D7\u05D5\u05EA \u05D4\u05D6\u05DE\u05E0\u05D9\u05DD, \u05E0\u05D4\u05DC\u05D5 \u05E4\u05D2\u05D9\u05E9\u05D5\u05EA \u05E2\u05EA\u05D9\u05D3\u05D9\u05D5\u05EA \u05D5\u05E2\u05D9\u05D9\u05E0\u05D5 \u05D1\u05D4\u05D9\u05E1\u05D8\u05D5\u05E8\u05D9\u05D4." }), _jsx(Box, { sx: { display: 'flex', justifyContent: 'center', gap: 5, flexWrap: 'wrap' }, children: [
+                        { color: 'primary.main', label: 'ניהול קבוצות' },
+                        { color: 'secondary.main', label: 'תזמון פגישות' },
+                        { color: '#2E7D32', label: 'מעקב היסטוריה' },
+                    ].map(({ color, label }) => (_jsxs(Box, { sx: { display: 'flex', alignItems: 'center', gap: 1 }, children: [_jsx(Box, { sx: { width: 12, height: 12, borderRadius: '50%', bgcolor: color } }), _jsx(Typography, { variant: "body1", color: "text.secondary", children: label })] }, label))) })] }) }));
+}
+//# sourceMappingURL=Home.js.map

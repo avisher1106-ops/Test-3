@@ -1,0 +1,35 @@
+
+> frontend@1.0.0 dev
+> vite
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m520[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m18:38:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m18:39:05[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m18:39:49[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/About.tsx[22m
+[2m18:43:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Meetings.tsx[22m
+[2m18:43:04[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33m@mui/icons-material/CheckCircle, @mui/icons-material/Error, @mui/icons-material/Info[32m[39m
+[2m18:43:04[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m18:43:08[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/AddMeeting.tsx[22m
+[2m18:43:14[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/EditMeeting.tsx[22m
+[2m18:45:37[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Navbar.tsx[22m
+[2m18:45:38[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33m@mui/icons-material/Menu[32m[39m
+[2m18:45:38[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m18:45:54[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx[22m
+[2m18:46:04[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/About.tsx[22m
+[2m18:46:47[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Meetings.tsx[22m
+[2m18:47:08[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/AddMeeting.tsx[22m
+[2m18:47:16[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/EditMeeting.tsx[22m
+[2m18:48:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx[22m
+[2m18:49:18[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Home.tsx[22m
+[2m18:49:19[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33m@mui/icons-material/CalendarMonth, @mui/icons-material/AddCircleOutline[32m[39m
+[2m18:49:19[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m18:49:43[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/MeetingForm.tsx[22m
+[2m18:50:14[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/Meetings.tsx[22m
+[2m18:50:14[22m [36m[1m[vite][22m[39m [32m✨ new dependencies optimized: [33m@mui/icons-material/Add, @mui/icons-material/DeleteOutline, @mui/icons-material/EditOutlined, @mui/icons-material/EventBusy, @mui/icons-material/WarningAmber[32m[39m
+[2m18:50:14[22m [36m[1m[vite][22m[39m [32m✨ optimized dependencies changed. reloading[39m
+[2m18:51:45[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Navbar.tsx[22m
+[2m18:53:45[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/MeetingForm.tsx[22m
